@@ -31,10 +31,3 @@ ROAS = total_purchase_value / total_spend
 
 
 
-
-print("CPM:", CPM)
-print("CPC:", CPC)
-print("CPR:", CPR)
-print("CTR:", CTR)
-print("Purchase Rate:", Purchase_Rate)
-print("ROAS:", ROAS)
