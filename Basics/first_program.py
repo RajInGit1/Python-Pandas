@@ -158,3 +158,4 @@ pd.crosstab(index, columns, values=None, aggfunc=None, margins=False, normalize=
 
 # handling the missing values
 
+s2 = pd.Series([11,22,33,44,55])
