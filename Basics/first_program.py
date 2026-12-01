@@ -173,3 +173,5 @@ data = {
 df = pd.DataFrame(data)
 
 print(df)
+
+df.groupby('Department')['Salary'].mean()
