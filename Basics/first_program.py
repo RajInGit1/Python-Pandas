@@ -160,3 +160,16 @@ pd.crosstab(index, columns, values=None, aggfunc=None, margins=False, normalize=
 
 s2 = pd.Series([11,22,33,44,55])
 dfd
+
+
+data = {
+    'Name': ['Raj', 'Amit', 'Priya', 'Sneha', 'Rahul'],
+    'Age': [22, 25, 23, 24, 26],
+    'City': ['Mumbai', 'Pune', 'Delhi', 'Mumbai', 'Navi Mumbai'],
+    'Salary': [15000, 25000, 20000, 18000, 30000],
+    'Department': ['HR', 'IT', 'Sales', 'HR', 'IT']
+}
+
+df = pd.DataFrame(data)
+
+print(df)
