@@ -176,3 +176,4 @@ print(df)
 
 df.groupby('Department')['Salary'].mean()
 # detect null value
+s2.isnull()
