@@ -1,3 +1,9 @@
 import numpy as np
 import pandas as pd 
-# fun cod
+# fun code
+
+print("🐼 Hello! I am Panda!")
+print("Welcome to the Panda Coding World!")
+
+for i in range(5):
+    print("🐼" * (i + 1))
