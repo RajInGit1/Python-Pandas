@@ -7,7 +7,7 @@ print("Welcome to the Panda Coding World!")
 
 for i in range(5):
     print("🐼" * (i + 1))
-# create fun code
+# create fun code 2
 print("🐼 Hello! I am Panda!")
 print("Welcome to the Panda Coding World!")
 
