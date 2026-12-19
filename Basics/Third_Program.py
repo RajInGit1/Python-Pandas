@@ -16,3 +16,4 @@ for i in range(5):
     print("🐼" * (i + 1))
 
 # create fun code 3
+print()
