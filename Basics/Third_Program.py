@@ -18,3 +18,5 @@ for i in range(5):
 # create fun code 3
 print("🐼 Hello! I am Panda!")
 print("Welcome to the Panda Coding World!!!")
+for i in range(5):
+    print("🐼" * (i + 1))
