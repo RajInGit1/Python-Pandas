@@ -1,2 +1,2 @@
 # code here
-import numpy
+import numpy as np
